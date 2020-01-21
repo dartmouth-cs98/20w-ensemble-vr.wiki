@@ -90,6 +90,7 @@ What personal niche would you like to fill?
 * LSC 200 at 3:30 on Mondays
 * LSC 200 at 4:30 on Thursdays
 * Novack at 7PM-9PM on Wednesday
+* Novack at 3PM-6PM on Friday
 * FoCo at 10AM-3PM on Saturday
 
 ### Responsiveness
