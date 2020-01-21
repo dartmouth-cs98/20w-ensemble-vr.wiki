@@ -16,11 +16,12 @@ My leadership style: **Analyst & Architect**
 What technical niche would you like to fill?
 
 * I have experience with Unity and Virtual Reality development
-* 
+* I also have experience with ML/DL techniques and am looking forward to applying them in a new setting.
 
 What personal niche would you like to fill?
 
-* 
+* I am good at setting deadlines for myself, and meeting goals.
+* I think I am able to communicate with team members well and both avoid and resolve conflicts.
 
 **Soo Hwan Park**
 
