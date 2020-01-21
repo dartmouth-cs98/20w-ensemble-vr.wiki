@@ -82,6 +82,21 @@ What personal niche would you like to fill?
 * I can help keep our project organized in terms of scheduling, code, and files
 
 
+**Myles Holt**
+
+My leadership style: **Analyst & Architect** 
+
+What technical niche would you like to fill?  
+
+* Coding and debugging - I (depending on the bug :)) enjoy debugging and figuring out solutions
+* Writing clean code in case my teammates wish to review or modify it. This is important so that teammates can more easily grasp an understanding of the existing code and make modifications to it
+
+What personal niche would you like to fill?
+
+* I’ve never worked with VR, but I spend some time watching very immersive and scary VR games (Five Nights At Freddy’s VR is one of my favorites). I hope to come up with ideas that may improve the immersive experience of the VR
+* I want to be a reliable groupmate. I may not be the most vocal, but if I have an objective, I hope to work through it
+* I’m always open to new ideas. If a groupmate wants something changed or has a cool idea, I will never say no
+
 
 ## I. Communication
 *You are required to spend at least 10 hours/week outside of class. Outline a general weekly meeting schedule with at least 1 time that everybody can make. That one meeting must include the entire team in the same room, in person. The rest of the 10 hours may be split into several sessions throughout the week. A nice tool for this is [when2meet](https://www.when2meet.com/).*
