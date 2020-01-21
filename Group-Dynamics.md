@@ -66,6 +66,23 @@ What personal niche would you like to fill?
 * I think that I have strong conflict resolution skills.
 
 
+**Bryan Shin**
+
+My leadership style: **Analyst & Architect** 
+
+What technical niche would you like to fill?
+
+* I have experience using the Unity game engine and the C# language
+* I have worked with basic robotics
+* I am confident in my design sense
+
+What personal niche would you like to fill?
+
+* I enjoy combining contrasting ideas into something coherent 
+* I can help keep our project organized in terms of scheduling, code, and files
+
+
+
 ## I. Communication
 *You are required to spend at least 10 hours/week outside of class. Outline a general weekly meeting schedule with at least 1 time that everybody can make. That one meeting must include the entire team in the same room, in person. The rest of the 10 hours may be split into several sessions throughout the week. A nice tool for this is [when2meet](https://www.when2meet.com/).*
 
