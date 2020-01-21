@@ -4,7 +4,7 @@
 * Bryan Shin
 * James Lee
 * Marshall Peng
-* Miles Holt
+* Myles Holt
 * Ryan Hyun
 * Soo Hwan Park
 
