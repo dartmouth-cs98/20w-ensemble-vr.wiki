@@ -8,9 +8,33 @@ submitter: your name
 *image if applicable*
 how it relates
 
-### Source Name | [method|competitive|market|background]  
-[link name](http://link/to/source)
-submitter: your name
+### A Virtual Therapy for Stage Fright| [method]  
+[A Virtual Therapy for Stage Fright](https://www.forbes.com/sites/carminegallo/2017/08/27/a-virtual-therapy-for-stage-fright-thats-remarkably-realistic/#1d69fb595f90)
+submitter: James Lee
 
-*image if applicable*
-how it relates
+This relates to one component of our application, where we are trying to simulate a concert hall to help musicians with stage fright. This article goes into the benefits of exposure therapy, as well as how Limbix is using exposure therapy in VR.
+
+### MySong: Automatic Accompaniment for Vocal Melodies| [competitive]  
+[MySong](https://www.microsoft.com/en-us/research/project/mysong-automatic-accompaniment-vocal-melodies/)
+submitter: James Lee
+
+This app provides accompaniment for vocal melodies. This is tangentially related to our project because, although it doesn't do it real-time, it produces accompaniment from scratch to fit with your vocal melodies. We might incorporate a similar function in addition to the real-time accompaniment of our application.
+
+### Unity Manual: Ambisonic Audio | [background]  
+[Ambisonic Audio](https://docs.unity3d.com/Manual/AmbisonicAudio.html)
+submitter: James Lee
+
+Ambisonic audio is a method to record, mix, and playback three-dimension 360-degree audio. This is a Unity guide on incorporating Ambisonic audio into a VR project.
+
+### A Bayesian Network for Real-Time Musical Accompaniment  | [background]  
+[A Bayesian Network for Real-Time Musical Accompaniment ](http://papers.nips.cc/paper/2035-a-bayesian-network-for-real-time-musical-accompaniment.pdf)
+submitter: James Lee
+
+This paper goes into detail on the bayesian network to implement real-time musical accompaniment. We could possible use this as a resource in implementing our own version of real-time accompaniment.
+
+### Accompanist | [competitive]  
+[Accompanist](https://www.appcompanist.com/)
+submitter: James Lee
+
+This product is a much simpler version of what we envision our product to be. This app plays accompaniment based on inputted settings, as well as with other features such as sustaining notes in the accompaniment or holding silences between chords. We might want to plan implementing a simple version such as this, where the accompaniment is customized due to user input before we implement the real-time accompaniment feature.
+
