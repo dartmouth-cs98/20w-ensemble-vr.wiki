@@ -82,4 +82,32 @@ submitter: Soohwan Park
 
 Artist who made a fully VR music video for his entire album.
 
+### Immersive Spatial Audio Reproduction for VR/AR Using Room Acoustic Modelling from 360° Images | [method]  
+[Immersive Spatial Audio Reproduction for VR/AR Using Room Acoustic Modelling from 360° Images](https://ieeexplore.ieee.org/document/8798247)
+submitter: Ryan Hyun
 
+This paper describes a method of reproducing spatial audio synchronized with visual stimulus. It involves using 360 degree cameras and simple 3D models to replicate a scene. The audio is reproduced using geometric and acoustic estimation properties in the constructed scene. The generated values are compared to ground-truth data gathered from the actual rooms. This relates to our project in that we can enhance the immersive experience of playing in a concert hall by implementing realistic sound physics as described in this study. 
+
+### Adele, Van Halen among musicians who battle stage fright | [market]  
+[Adele, Van Halen among musicians who battle stage fright](https://www.grammy.com/grammys/news/adele-van-halen-among-musicians-who-battle-stage-fright)
+submitter: Ryan Hyun
+
+This article discusses the prevalence of stage fright even amongst famous performers. It helps contextualize the scale of one of the problems our project stands to address. It also suggests another way to implement the performance experience for a musician: simulate a live audience.
+
+### iRealPro | [competition]  
+[iRealPro](https://irealpro.com)
+submitter: Ryan Hyun
+
+This app provides accompaniment that is based on predetermined chord progressions. It supports uploading and sharing unique chord charts. It also offers a teaching element for piano and guitar. Our approach differs in that we want our accompaniment to track to the musician’s performance in real time. We could also implement a structured accompaniment that takes in parameters such as tempo for musicians who want to practice with a more constant accompaniment. 
+
+### Noise-Robust Pitch Detection using Auto-correlation Function with Enhancements | [method]  
+[Noise-Robust Pitch Detection using Auto-correlation Function with Enhancements](https://www.sciencedirect.com/science/article/pii/S1319157810800023)
+submitter: Ryan Hyun
+
+This paper describes a pitch detection algorithm, which could be used in the real-time component of our project. It involves autocorrelation function, band-pass filters, and smoothing to determine pitch. An efficient method should be used in the implementation of our real-time accompaniment, and that is what this paper presents.
+
+### Effect of Virtual Reality Graded Exposure on Anxiety Levels of Performing Musicians: A Case Study | [background]  
+[Effect of Virtual Reality Graded Exposure on Anxiety Levels of Performing Musicians: A Case Study (https://academic.oup.com/jmt/article/41/1/70/1035041)
+submitter: Ryan Hyun
+
+This paper shows that virtual reality can be used to simulate a real performance environment. It finds that a computer-generated scene could create plausible conditions. This suggests that our project could be effective in creating a realistic performance experience for musicians who struggle with performance anxiety.
