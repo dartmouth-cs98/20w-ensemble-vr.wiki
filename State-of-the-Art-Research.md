@@ -184,3 +184,47 @@ This is a more recent paper, 2019 describing another Machine Learning approach t
 [link name](https://dl.acm.org/doi/abs/10.1145/3347450.3357661) submitter: Marshall Peng
 
 This is another technique that attempts to align Audio to MIDI files. The technique offers a significant boost in performance on the MAPS dataset compared to other techniques when the align error threshold is set to 10 ms. 
+
+### A Virtual Therapy For Stage Fright That's Remarkably Realistic | [Market]
+
+[A Virtual Therapy For Stage Fright That's Remarkably Realistic](https://www.forbes.com/sites/carminegallo/2017/08/27/a-virtual-therapy-for-stage-fright-thats-remarkably-realistic/)
+Submitter: Myles Holt
+
+This article goes in depth about fighting various phobias that people deal with in their lives, such as public speaking, skydiving, or phobias involving certain creatures. The therapy involves placing the patient in a realistic virtual environment that may even involve personal aspects (such as a presentation that you had created in real life). The technology places the patient under varying and progressive levels of stress until they are confident in dealing with their phobia. 
+
+### The responsibility of audience members at concerts, plays and dance performances goes beyond mere courtesy | [Market]
+
+[The responsibility of audience members at concerts(https://www.creativitypost.com/article/responsibility_of_the_audience)
+Submitter: Myles Holt
+
+This article goes into detail about the importance of the interaction and communication between the performer and the audience. It is important for an audience to respond and “feel” the performance. It allows for a more enjoyable experience and improves the performer’s confidence in their craft. Think about watching a movie; The experience is much more enjoyable for all if everyone is laughing rather than remaining silent. It is important that when building this VR app, we make sure that the audience is receptive to the performance, which will in return improve the performer’s confidence on stage. It is also important to keep the audience’s reactions realistic. 
+
+### Building a Virtual Reality Music Instrument | [Method]
+
+[Building a Virtual Reality Music Instrument](https://medium.com/@jespervega/building-a-virtual-reality-music-instrument-d97bdf9fc5d4)
+Submitter: Myles Holt
+
+Although I have watched people experience VR, I have never tried it myself and I don’t know any of the technologies that are used to build a realistic VR experience. This article talks about the technological choices that go into making VR. The two main technologies discussed here which may be relevant to our project are Unity3D (used for the 3D space) and Leap Motion (used for the controller). Google Cardboard can be used as the headpiece due to its low cost, but there may be better pieces of equipment that are available as well.
+
+### Oculus Go Features | [Market]
+[Oculus Go Features](https://www.oculus.com/go/features/)
+Submitter: Myles Holt
+
+If we want our VR experience to be as accurate and authentic as possible, it is necessary that we seek out the best technology for the task. Each project has a $100 budget. Many high tier headsets are far beyond this price tag, so we may not have access to those. However, the Oculus Go seems like a promising option. The price sits at $150 (32 GB), however it is possible to get them used for a cheaper price, below $100. The Go has a spatial audio driver for the best audio experience, lightweight fabrics, clear optics and quality, and is very portable. 
+
+### Learn An Instrument In Virtual Reality With Percussive VR | [Competition]
+[Learn An Instrument In Virtual Reality With Percussive VR](https://uploadvr.com/percussive-vr-learn/)
+Submitter: Myles Holt
+
+When building our project, it is important to understand that there are other projects similar to what we are going to build. On our particular project, there are two important goals: (1) To give a performer the opportunity to learn an instrument with easy access and low cost (2) To place the performer in a realistic and pressured environment in such a way that they feel like they are truly living that experience. What can we learn from this application? How does it compare to what we are trying to accomplish. I think there’s a lot to learn from Percussive VR, and I also think there are things that we can do to improve that kind of experience. 
+
+
+
+
+
+
+
+
+
+
+
