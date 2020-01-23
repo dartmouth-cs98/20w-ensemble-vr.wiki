@@ -107,7 +107,7 @@ submitter: Ryan Hyun
 This paper describes a pitch detection algorithm, which could be used in the real-time component of our project. It involves autocorrelation function, band-pass filters, and smoothing to determine pitch. An efficient method should be used in the implementation of our real-time accompaniment, and that is what this paper presents.
 
 ### Effect of Virtual Reality Graded Exposure on Anxiety Levels of Performing Musicians: A Case Study | [background]  
-[Effect of Virtual Reality Graded Exposure on Anxiety Levels of Performing Musicians: A Case Study (https://academic.oup.com/jmt/article/41/1/70/1035041)
+[Effect of Virtual Reality Graded Exposure on Anxiety Levels of Performing Musicians: A Case Study] (https://academic.oup.com/jmt/article/41/1/70/1035041)
 submitter: Ryan Hyun
 
 This paper shows that virtual reality can be used to simulate a real performance environment. It finds that a computer-generated scene could create plausible conditions. This suggests that our project could be effective in creating a realistic performance experience for musicians who struggle with performance anxiety.
