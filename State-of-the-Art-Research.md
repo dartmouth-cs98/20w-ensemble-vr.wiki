@@ -194,7 +194,7 @@ This article goes in depth about fighting various phobias that people deal with 
 
 ### The responsibility of audience members at concerts, plays and dance performances goes beyond mere courtesy | [Market]
 
-[The responsibility of audience members at concerts(https://www.creativitypost.com/article/responsibility_of_the_audience)
+[The responsibility of audience members at concerts](https://www.creativitypost.com/article/responsibility_of_the_audience)
 Submitter: Myles Holt
 
 This article goes into detail about the importance of the interaction and communication between the performer and the audience. It is important for an audience to respond and “feel” the performance. It allows for a more enjoyable experience and improves the performer’s confidence in their craft. Think about watching a movie; The experience is much more enjoyable for all if everyone is laughing rather than remaining silent. It is important that when building this VR app, we make sure that the audience is receptive to the performance, which will in return improve the performer’s confidence on stage. It is also important to keep the audience’s reactions realistic. 
