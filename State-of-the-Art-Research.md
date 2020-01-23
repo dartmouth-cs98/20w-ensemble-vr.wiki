@@ -146,3 +146,41 @@ https://flypaper.soundfly.com/produce/4-techniques-realistic-orchestral-strings/
 submitter: Bryan Shin
 
 This article outlines the steps to creating realistic orchestra sounds using MIDI. One key feature of our project is the ability to represent a full string orchestra as the accompanying part. However, in order to do so, we need to create realistic sounds of the orchestra to use as the accompaniment algorithm progresses through a score. Otherwise, it would create an artificial and unrealistic performance experience, which goes against our goals. We want the experience to be as immersive and realistic as possible so that the musician is not misled in any way.
+
+### Score Following as a Multi-Modal Reinforcement Learning Problem | [method]
+
+[link name](https://transactions.ismir.net/articles/10.5334/tismir.31/) submitter: Marshall Peng
+
+This paper describes a technique using reinforcement learning, more specifically Synchronous advantage actor critic (A2C) and Proximal Policy Optimization (PPO), to try to do the task of score following. This, unlike many other techniques uses raw score images rather than computer-readable score representations, which  makes it a considerably harder task.
+
+
+
+### Audio-to-score alignment of piano music using RNN-based automatic music transcription| [method]
+
+[link name](https://arxiv.org/abs/1711.04480) submitter: Marshall Peng
+
+This paper describes a framework for audio-to-score alignment on piano performance that employs automatic music transcription using recurrent neural networks. The researchers use two recurrent neural networks. One that predicts the presence of 88 notes or 12 chroma in frame-level and the other detects note onsets in 12 chroma. The two are then combined for the audio-to-score alignment. 
+
+
+
+### Real-Time Audio-to-Score Alignment of Music Performances Containing Errors and Arbitrary Repeats and Skips| [method]
+
+[link name](https://arxiv.org/abs/1512.07748) submitter: Marshall Peng
+
+This paper discusses real-time alignment of audio signals of music performance to the corresponding score, which can handle tempo changes, errors and arbitrary repeats and/or skips. However, in this paper they only use monophonic performances rather than polyphonic
+
+
+
+### Polyphonic Piano Music Transcription using Long Short-Term Memory| [method]
+
+[link name](https://ieeexplore.ieee.org/abstract/document/8944400) submitter: Marshall Peng
+
+This is a more recent paper, 2019 describing another Machine Learning approach to music transcription using LSTM's. The model the researchers used is designed for piano music and gives one of the 88 keys as an output, and is designed for polyphonic music rather than monophonic. 
+
+
+
+### An Improvement on Audio-to-MIDI Alignment Using Triplet Pair| [method]
+
+[link name](https://dl.acm.org/doi/abs/10.1145/3347450.3357661) submitter: Marshall Peng
+
+This is another technique that attempts to align Audio to MIDI files. The technique offers a significant boost in performance on the MAPS dataset compared to other techniques when the align error threshold is set to 10 ms. 
