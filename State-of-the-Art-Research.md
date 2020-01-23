@@ -45,4 +45,41 @@ submitter: Soohwan Park
 
 This project is an augmented reality piano learning tool focusing on teaching improvisation in blues, rock, jazz and classical styles. Students are able to watch virtual hand demonstrations, as well as their own, and play along with AR-projected virtual bands and musicians. This project is useful because we need to account for the user experience as they play their instruments. Our project could model this, especially the virtual hands and instruments.
 
+### Virtual Reality Musical Instruments: State of the Art, Design Principles, and Future Directions | [method]
+[Virtual Reality Musical Instruments: State of the Art, Design Principles, and Future Directions
+](https://www.mitpressjournals.org/doi/pdf/10.1162/COMJ_a_00372)
+submitter: Soohwan Park
+
+The paper describes design guidelines of Virtual Reality Musical Instruments (VRMI) and their evaluation methods. As not all instruments can be properly designed and developed for the immersive experience (for example, it’s difficult to play the double bass and the xylophone), the content of the paper can serve as the foundation of virtual instruments. 
+
+### MelodyVR | [market]
+[MelodyVR](https://www.nme.com/blogs/nme-blogs/virtual-reality-can-make-you-feel-like-youre-at-an-actual-concert-onstage-with-the-band-how-vr-is-bringing-live-concerts-into-our-homes-2381721)
+submitter: Soohwan Park
+
+This app is not necessarily a competitor, as it’s what the product for those on the other side of the stage looks like. It puts you inside a big live performance and allow you to change the spot you’re viewing the concert from, further enhancing the immersive experience. If the core of this app is combined with what we hope to achieve in our project, it can create a virtual environment for the performers and audience simultaneously!
+
+### A Real-Time Spatial Sound Processor for Music and Virtual Reality Applications | [background]
+[A Real-Time Spatial Sound Processor for Music and Virtual Reality Applications](https://hal.archives-ouvertes.fr/hal-01106971/)
+submitter: Soohwan Park
+
+The Spatialisateur is a real-time spatial processor that allows the reproduction and control of the localization of sound sources and the projection of sounds in a real or virtual space. When we place users on a VR stage, the kind of sound system undoubtedly adds to the user’s immersive experience.
+
+### Music-enhanced Immersive Virtual Reality in the Rehabilitation of Memory related Cognitive Processes and Functional Abilities: A Case Report | [market]
+[Music-enhanced Immersive Virtual Reality in the Rehabilitation of Memory related Cognitive Processes and Functional Abilities: A Case Report](https://www.mitpressjournals.org/doi/abs/10.1162/1054746011470217)
+### Evolution of music performance anxiety and quality of performance during virtual reality exposure training
+ | [market]
+[Evolution of music performance anxiety and quality of performance during virtual reality exposure training
+](https://link.springer.com/article/10.1007/s10055-016-0283-y)
+
+submitter: Soohwan Park
+
+This paper discusses the therapeutic effects of VR music  on individuals with cognitive impairment and those with stage fright. In addition to the real-time accompaniment , it shows that VR music does indeed have such an amazing potential. Creating such a  user-friendly therapeutic product is a possible direction that the project can take.
+
+
+### Björk Vulnicara | [market]
+[Björk Vulnicara](https://pitchfork.com/news/bjork-announces-new-vulnicura-vr-experience/)
+submitter: Soohwan Park
+
+Artist who made a fully VR music video for his entire album.
+
 
