@@ -38,3 +38,11 @@ submitter: James Lee
 
 This product is a much simpler version of what we envision our product to be. This app plays accompaniment based on inputted settings, as well as with other features such as sustaining notes in the accompaniment or holding silences between chords. We might want to plan implementing a simple version such as this, where the accompaniment is customized due to user input before we implement the real-time accompaniment feature.
 
+
+### Music Everywhere | [method]
+[Music Everywhere](https://www.etc.cmu.edu/projects/music-everywhere/index.php/category/proto/)
+submitter: Soohwan Park
+
+This project is an augmented reality piano learning tool focusing on teaching improvisation in blues, rock, jazz and classical styles. Students are able to watch virtual hand demonstrations, as well as their own, and play along with AR-projected virtual bands and musicians. This project is useful because we need to account for the user experience as they play their instruments. Our project could model this, especially the virtual hands and instruments.
+
+
