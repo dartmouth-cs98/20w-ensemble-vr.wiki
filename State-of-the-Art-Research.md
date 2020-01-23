@@ -111,3 +111,38 @@ This paper describes a pitch detection algorithm, which could be used in the rea
 submitter: Ryan Hyun
 
 This paper shows that virtual reality can be used to simulate a real performance environment. It finds that a computer-generated scene could create plausible conditions. This suggests that our project could be effective in creating a realistic performance experience for musicians who struggle with performance anxiety.
+
+
+### GSound: Interactive Sound Propagation for Games | [method]  
+http://gamma.cs.unc.edu/GSOUND/
+submitter: Bryan Shin
+
+This paper details how different sound sources sound based off of real-time sound wave physics. The algorithms take into account the environment and the location of the user in order to produce a realistic sound experience. This could be incorporated into our project as a means of creating an accurate and immersive accompaniment experiment.
+
+
+### Managing Stage Fright | [background]  
+https://ledgernote.com/columns/gigs-live-performance/managing-stage-fright/
+submitter: Bryan Shin
+
+The article talks about various reasons for stage fright, and how it is commonly tackled. Further, it details what the authors think the optimal methods of dealing with stage fright are. This could potentially be of inspiration for many aspects of this project, since one of our goals is to help musicials overcome stage fright by increasing performance experience. Incorporating other means of reducing stage fright using tips from this article could improve the effectiveness of our product even more.
+
+
+### Amplify VR | [competitive]  
+https://mbryonic.com/portfolio/amplify-vr/
+submitter: Bryan Shin
+
+Amplify VR is a product that allows musicians to input a piece of recorded music, and then creates an immersive virtual reality experience from that recording's sound patterns. It's aim is to make what is normally a purely auditory experience into one that is multi-sensory. This could be a cool approach to our project as well, since our project is also creating a multi-sensory experience of music. This could be useful in helping new musicians become more enthusiastic about music and their instruments.
+
+
+### Sample Sumo | [competitive]  
+https://www.samplesumo.com/music-following
+submitter: Bryan Shin
+
+Sample sumo is a product that successfully performs a key aspect of our project: it listens to music being played and keeps track of where the musicain is in the score. This is the core of our project, as the AI accompanist needs to be able to figure out where the musician is playing in order to accompany him/her correctly. This product could give us an excellent benchmark of how effective our own score-following implementation is. Similarly, it may also reveal features that would be beneficial to incorporate into our own project.
+
+
+### Creating Realistic Orchestra Sounds | [method]  
+https://flypaper.soundfly.com/produce/4-techniques-realistic-orchestral-strings/
+submitter: Bryan Shin
+
+This article outlines the steps to creating realistic orchestra sounds using MIDI. One key feature of our project is the ability to represent a full string orchestra as the accompanying part. However, in order to do so, we need to create realistic sounds of the orchestra to use as the accompaniment algorithm progresses through a score. Otherwise, it would create an artificial and unrealistic performance experience, which goes against our goals. We want the experience to be as immersive and realistic as possible so that the musician is not misled in any way.
