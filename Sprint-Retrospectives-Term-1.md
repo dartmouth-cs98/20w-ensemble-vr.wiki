@@ -1,8 +1,10 @@
 * Sprint #1 Retrospective: 
     * members in attendance:
         ![selfie proof of meeting]()
-        - [x] Jame Lee
-        - [ ] Alladin
+        - [x] James Lee
+        - [x] 
+        - [x]
+        - [x] 
     * what worked well
         * We delegated tasks well and were able to work independently successfully.
         * 
