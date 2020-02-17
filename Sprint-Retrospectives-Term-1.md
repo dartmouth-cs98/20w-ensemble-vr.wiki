@@ -43,3 +43,42 @@
               * Separate audio channels for the ensemble members' accompaniment to come from different sources
     * briefly summarize any other topics/discussions
         * We discussed whether or not we should move Unity assets to Unity for Github as some assets exceed Github's limit for file uploads (100MB). 
+
+
+* Retrospective on Sprint #2: 
+    * members in attendance:
+    * ![](https://i.imgur.com/9xIGPjz.jpg)
+
+
+        - [x] James Lee
+        - [x] Soohwan Park
+        - [x] Marshall Peng 
+    * **what worked well**
+        * Continued to make progress on VR environment modeling in separate scenes so that each member was able to work independently
+        * Determined that the reinforcement learning based techniques described in Henkel et al. are probably not going to be a viable option for our time frame and our requirements. 
+            * Although the techniques described show a lot of promise, in absolute terms, the current state of the art isn't accurate enough to be a reliable accompanist. 
+        * We were able to get a form of polyphonic pitch detection working.
+        * Everyone in the group now knows Maya, how to generate basic 3D models and give components to those models in Unity
+    * **what didn't**
+        * Hand motion detection is a more experimental feature than we previously thought it to be. We decided to put this as a secondary/stretch feature and focus on other parts of the program first. 
+        * We definitely need to play around with the polyphonic pitch detection more. It suffers a lot from lag as well as noise from outside sources.
+    * **self assessment on progress**
+        * We need to pick up speed on modeling the concert hall, since we still have a lot of unfinished modeling- such as the audience section of the hall, including audience members.
+        * While modeling needs to continue happening, some other components of the program that also need work are MIDI implementation, User Interface, and other functions that belong to the core flow of this program.
+        * We started devising potential pivot ideas, such as being able to play music with someone across the globe. 
+          * give an estimate of how far towards your goals you are, do you think you're on track? 
+          * We are on track to giving a functional demo of our project in Technigala, since the backstage and front stage modeling is nearly completed.
+        * lay out *each* of the following weeks till end of term with brief goals for each
+          * current week: 
+              * Tune parameters of polyphonic pitch detection model
+              * Continue to work on implementation of Viterbi's algorithm
+                  * Likely a model similar to the one discussed in Rao 2018.
+              * Finish MIDI integration between Python and Unity
+              * Continue work with modeling
+          * week #8: 
+              * Finish and optimize Viterbi implementation
+              * Finish basic concert hall
+              * Finish basic User Interface 
+          * week #9: 
+              * Finish core modeling
+              * Allow the user to follow the flow of the program, including choosing his score and the instrument, and play along with the background music.
