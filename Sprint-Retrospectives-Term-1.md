@@ -82,3 +82,40 @@
           * week #9: 
               * Finish core modeling
               * Allow the user to follow the flow of the program, including choosing his score and the instrument, and play along with the background music.
+
+
+* Retrospective on Sprint #3: 
+    * members in attendance:
+    * https://drive.google.com/file/d/1gfvPbEglwrLEpuTX5pEktihyorEKZO9L/view?usp=sharing
+        - [x] Bryan Shin
+        - [x] Soohwan Park
+        - [x] Myles Holt
+        - [x] Ryan Hyun
+    * **what worked well**
+        * Resolved merge conflicts regarding Unity scenes.
+        * We have finalized our model for score-following.
+        * The basic backstage scene's functionality is finished
+        * Player movement to specified tiles on the floor has been implemented via pinch-gesture recognition.
+    * **what didn't**
+        * We again had to pivot with respect to our score-following approach. MIDI implementation for our purposes would not be feasible.
+        * We are constantly learning that Unity and Git do not go together.
+        * Unity's implementation of hand gestures and hand-tracking is buggy and does not allow for the player to exist in any other point than (0,0,0).
+        * Syncing orchestra characters with instruments was fine, however when exported as .fbx and reimported, the instrument becomes detached from the parent bones, and the scaling of the instruments is extremely large.
+    * **self assessment on progress**
+        * We need to find a good workflow where everyone is aware of pushes, pulls, and merges to deal with merge conflicts efficiently.
+        * We need to finish the backend algorithm ASAP.
+        * We need to carry out tests on real music files.
+        
+          * week #8: 
+              * Finish and optimize tempo following algorithm
+              * Integrate algorithm with a script in Unity
+              * Finish basic User Interface, including game features, like pauses, replay, 
+              * Integrate all of the Unity scenes together so that a player can navigate through the whole game 
+              * Create basic animations for the character models
+                  * Audience clapping motions
+                  * Walking animations for characters (?)
+                  * Orchestra motions
+          * week #9: 
+              * Finish core modeling
+              * Allow the user to follow the flow of the program, including choosing his score and the instrument, and play along with the background music.
+              * Carefully consider the user flow from the start of the application to ending the application (i.e. creating a seamless user experience through all aspects of the application)
