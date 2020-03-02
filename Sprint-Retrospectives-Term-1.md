@@ -119,3 +119,33 @@
               * Finish core modeling
               * Allow the user to follow the flow of the program, including choosing his score and the instrument, and play along with the background music.
               * Carefully consider the user flow from the start of the application to ending the application (i.e. creating a seamless user experience through all aspects of the application)
+
+
+
+
+
+* Retrospective on Sprint #4: 
+    * members in attendance:
+    * https://drive.google.com/file/d/1iUTC7DnFHK_B7OuNhKhQj95Calb6Qs_S/view?usp=sharing
+        - [x] Bryan Shin
+        - [x] Soohwan Park
+        - [x] Marshall Peng
+        - [x] Ryan Hyun
+        - [x] James Lee
+    * **what worked well**
+        * The individual components for the demo are almost complete, including functionality, modeling, and scene flow. With the integration of all the parts and further refinement, the demo is expected to be successful with the user being able to play along with the accompaniment.
+        * We have a plan for implementing the score-following algorithm and the dataflow from the python app to the Unity project.
+    * **what didn't**
+        * We had other plans for implementing the score-following algorithm such as other models and using Flask. These ideas were helpful in deciding the ultimate model for score-following but did take a significant amount of time this term. This caused us to reorganize our priorities and make score-following a Term 2 functionality.
+        * We ran into more merge conflicts with Unity files.
+        * We realized that we were not going to finish score-following in time for Technigala. We are going to play a fixed-tempo recording in Unity to function as accompaniment. 
+        * Syncing orchestra characters with instruments was fine, however when exported as .fbx and reimported, the instrument becomes detached from the parent bones, and the scaling of the instruments is extremely large.
+    * **self assessment on progress**
+        * We need to integrate the components of the project into a complete package.
+        * We need to get a headstart on the score-following algorithm for next term.
+        
+        
+          * week #9: 
+              * Tie up all loose ends concerning any merge conflicts.
+              * Put the project together.
+              * Deliver a working application for Technigala on Friday.
