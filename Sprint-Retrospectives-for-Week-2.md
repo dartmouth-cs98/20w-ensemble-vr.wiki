@@ -1,0 +1,45 @@
+* Retrospective on Sprint #1: 
+    * members in attendance:
+        selfie proof of meeting (https://gyazo.com/702ea5507106a1e7c11f194635460c4a)
+        - [x] Ryan Hyun
+        - [x] Bryan Shin
+        - [x] Soohwan Park
+        - [x] Myles Holt
+        - [x] James Lee
+
+    * what worked well
+        * We figured out how to properly split scenes in order to work concurrently on functions that will be in the same scene in the final product.
+        * We also figured out how to merge the proper scenes at the end of each week which would serve as checkpoints
+        * We've made definite progress on the score following algorithm.
+        * We have implemented the possible output funcitions for the score following algorithm: individual note playback and wav file tempo adjustment.
+    * what didn't
+        * By the time of our meeting, we hadn't tested the load additively function, so we were still 100% not sure about the separate-scene approach.
+        * We've looked into tempo/beat tracking. However, the implementation is still unclear for this similar to score following. Thankfully, progress is definitely being made.
+    * self assessment on progress
+        * where are you in relation to progress towards final product? 
+          * We are making good progress, and most importantly, we are setting ourselves up for faster progress in the future by improving the structure and implementaiton of our project. 
+          * We have a good idea of how to work on Unity more efficiently (without merge conflicts), so we should have less trouble with version control this term.
+          * We still need to refine the models and get smooth UI and scene transitions.
+        * lay out *each* of the following weeks till end of term with brief goals for each
+          * current week: 
+              * Establish good Unity-git conduct with the separate-scenes approach.
+              * Make strong progress on refining animations.
+              * Figure out communications between oculus and external source (computer, server, etc)
+          * week 3: 
+              * Nearly finish refining models and animations
+              * Sync music, animations, and user-flow together
+          * week 4: 
+              * Test score-following and try to integrate the algorithm with Unity.
+          * week 5:
+              * Finalize all animations 
+              * Finalize character models
+          * week 6:
+              * Work through all edge cases for the application, and ensure seamless transitions from start to finish of the game.
+          * week 7: 
+              * Finalize the application based off of user-testing within our own team members
+          * week 8: 
+              * Conduct user testing with other peers to find even more edge cases and suggestions
+          * week 9:
+              * Finish integrating the suggestions from user-testing
+          * week 10:
+              * Finalize the application!
