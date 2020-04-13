@@ -43,3 +43,46 @@
               * Finish integrating the suggestions from user-testing
           * week 10:
               * Finalize the application!
+
+
+* Retrospective on Sprint #2: 
+    * members in attendance:
+        selfie proof of meeting (https://files.slack.com/files-pri/TQ19QMD6Z-F011Y5URH3N/screen_shot_2020-04-13_at_12.58.40_pm.png)
+        - [x] Ryan Hyun
+        - [x] Bryan Shin
+        - [x] Marshall Peng
+        - [x] Myles Holt
+        - [x] James Lee
+
+    * what worked well
+        * The basic tempo tracking works with tap inputs. It gives a bpm value after each note played. The next step is to translate this bpm to a soundtrack speed multiplier, and then test to see if the experience is reasonable.
+        * We have a thorough tutorial mode that should help users understand how to interact with the product. 
+        * We have not had sticking points with respect to modeling and animations so far.
+        * We were able to create clapping animation based on whether song had ended or not
+    * what didn't
+        * We haven't finished a working implementation of score-following.
+        * We haven't yet figured out how to communicate between the oculus and a computer. This will be this upcoming week's task.
+        * We need to pick up the pace in order to finish a serviceable product by week 7.
+    * self assessment on progress
+        * where are you in relation to progress towards final product? 
+          * We are making good progress on refining various elements of our project. The dynamic music accompaniment algorithms have become tangible, testable, python scripts that just need to be refined and tuned. We are in the process of further refining the unity elements such as models, animations, and interactions.
+        * lay out *each* of the following weeks till end of term with brief goals for each
+            * current week:
+                * Nearly finish refining models and animations
+                * Sync music, animations, and user-flow together
+                * Figure out communications between oculus and external source (computer, server, etc)
+            * week 4:
+                * test score-following and try to integrate the algorithm with Unity.
+            * week 5:
+                * Finalize all animations
+                * Finalize character models
+            * week 6:
+                * Work through all edge cases for the application, and ensure seamless transitions from start to finish of the game.
+            * week 7:
+                * Finalize the application based off of user-testing within our own team members
+            * week 8:
+                * Conduct user testing with other peers to find even more edge cases and suggestions
+            * week 9:
+                * Finish integrating the suggestions from user-testing
+            * week 10:
+                * Finalize the application!
