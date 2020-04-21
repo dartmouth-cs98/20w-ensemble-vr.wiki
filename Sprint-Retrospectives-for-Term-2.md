@@ -86,3 +86,43 @@
                 * Finish integrating the suggestions from user-testing
             * week 10:
                 * Finalize the application!
+
+* Retrospective on Sprint #3: 
+    * members in attendance:
+        selfie proof of meeting (https://dartmouth.enterprise.slack.com/files/W0101JTG3G9/F01272B1YQJ/screen_shot_2020-04-20_at_6.20.26_pm.png)
+        - [x] Ryan Hyun
+        - [x] Bryan Shin
+        - [x] Marshall Peng
+        - [x] Myles Holt
+        - [x] James Lee
+        - [x] Soohwan Park
+
+    * what worked well
+        * Tempo following (speeding up/slowing down) works pretty nicely.
+        * Animations of orchestra members have been standardized and implemented.
+        * Animation of auience have been fixed so that it is not as jittery and excessive. 
+    * what didn't
+        * For score following, might need to rework representation of Score and Notes.
+        * We had trouble scheduling a meeting outside of class last week. 
+        
+    * self assessment on progress
+        * where are you in relation to progress towards final product? 
+          * We have the technical portion of the project finished. We need to integrate that into the rest of the program. We also need to clean up our repository. Once we finish these steps, we should have a serviceable product.
+        * lay out *each* of the following weeks till end of term with brief goals for each
+            * current week:
+                * Figure out communications between oculus and external source (computer, server, etc)
+                * test score-following and try to integrate the algorithm with Unity.
+                * Clean up repo.
+            * week 5:
+                * Finalize all animations
+                * Finalize character models
+            * week 6:
+                * Work through all edge cases for the application, and ensure seamless transitions from start to finish of the game.
+            * week 7:
+                * Finalize the application based off of user-testing within our own team members
+            * week 8:
+                * Conduct user testing with other peers to find even more edge cases and suggestions
+            * week 9:
+                * Finish integrating the suggestions from user-testing
+            * week 10:
+                * Finalize the application!
