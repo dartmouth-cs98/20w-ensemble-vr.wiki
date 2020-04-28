@@ -126,3 +126,45 @@
                 * Finish integrating the suggestions from user-testing
             * week 10:
                 * Finalize the application!
+
+
+* Retrospective on Sprint #4: 
+    * members in attendance:
+        selfie proof of meeting (https://slack-files.com/TQ19QMD6Z-F012N0V1LE7-a428f977d9)
+        - [x] Ryan Hyun
+        - [x] Bryan Shin
+        - [x] Marshall Peng
+        - [x] Myles Holt
+
+    * what worked well
+        * The efficiency of the score following algorithm was improved greatly, reducing the runtime to be faster than the rate at which we record.
+        * The animations for the orchestra are made and synced up with the music start/stop
+        * We have a working game manager script that keeps persistent changes across scenes.
+        * Added designs and new changes to frontstage to give a more realistic look
+    * what didn't
+        * Frame rate of when looking at the orchestra is quite low. We have to improve framerate
+        * We had some trouble with setting up a meeting during class this week.
+        
+    * self assessment on progress
+        * where are you in relation to progress towards final product? 
+          * The Unity client is looking good, nearly all of essential functionality is there.
+          * We have overcome most of the setbacks we've run into with the score-following algorithm.
+          * We still have to wire the settings to the rest of the project.
+        
+        * lay out *each* of the following weeks till end of term with brief goals for each 
+            * current week:
+                * Finalize all animations
+                * Finalize character models
+                * Incorporate the dynamic score following into the Unity application
+                * Figure out communications between oculus and external source (computer, server, etc)
+            * week 6:
+                * test score-following and try to integrate the algorithm with Unity.
+                * Work through all edge cases for the application, and ensure seamless transitions from start to finish of the game.
+            * week 7:
+                * Finalize the application based off of user-testing within our own team members
+            * week 8:
+                * Conduct user testing with other peers to find even more edge cases and suggestions
+            * week 9:
+                * Finish integrating the suggestions from user-testing
+            * week 10:
+                * Finalize the application!
