@@ -168,3 +168,39 @@
                 * Finish integrating the suggestions from user-testing
             * week 10:
                 * Finalize the application!
+
+* Retrospective on Sprint #5: 
+    * members in attendance:
+        selfie proof of meeting (https://slack-files.com/TQ19QMD6Z-F012N0V1LE7-a428f977d9)
+        - [x] Ryan Hyun
+        - [x] Bryan Shin
+        - [x] Marshall Peng
+
+    * what worked well
+        * There were no significant merge conflicts that interrupted workflow. 
+        * The project has improved visually, specifically the back and front stages.
+        * Alot of the individual components are being finished and refined nicely. Now we have to connect all of the parts together.
+        * The score-following works reasonably with simple pieces and melodies. We are working on a simple demo.
+    * what didn't
+        * The frame rate when looking at certain parts of the scene is really bad due to the models and animations
+        * Our Unity project is getting messy in terms of organization, both the Github repository and the Unity files proper
+        
+    * self assessment on progress
+        * where are you in relation to progress towards final product? 
+          * Our project can navigate each scene smoothly. We need to incorporate the finished score-following algorithm into the Unity side. We also have to continue polishing and streamlining models and animations. Finally, we need to implement smaller features into the front stage and back stage such as music selection and set tempo playback.
+        
+        * lay out *each* of the following weeks till end of term with brief goals for each 
+            * current week:
+                * Finalize all animations
+                * Create simpler models to improve frame rate
+                * Establish two-way TCP connection between Unity project and python application
+                * Work through all edge cases for the application, and ensure seamless transitions from start to finish of the game
+                * Clean up our repository; remove uneeded files
+            * week 7:
+                * Finalize the application based off of user-testing within our own team members and the other VR team
+            * week 8:
+                * Conduct user testing with other peers to find even more edge cases and suggestions
+            * week 9:
+                * Finish integrating the suggestions from user-testing
+            * week 10:
+                * Finalize the application!
