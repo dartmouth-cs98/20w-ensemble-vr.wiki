@@ -204,3 +204,31 @@
                 * Finish integrating the suggestions from user-testing
             * week 10:
                 * Finalize the application!
+
+* Retrospective on Sprint #6: 
+    * members in attendance:
+        selfie proof of meeting (https://slack-files.com/TQ19QMD6Z-F013E42V353-fdb82627b1)
+        - [x] Ryan Hyun
+        - [x] Bryan Shin
+
+    * what worked well
+        * All of the individual components are essentially finished. Similarly, these componenets have been wired together.
+    * what didn't
+        * We did not get to work on writing any of the server/client components of the project.
+        * We had a minor merge conflict at the beginning of the week that stalled progress, but we were able to fix it for the most part.
+    * self assessment on progress
+        * where are you in relation to progress towards final product? 
+          * All aspects of the project outside of the connection between the Unity application and the python application are finished. We only need to complete the C# server and python client. We also need to work on lighting in the scenes and continue improving models and animations.
+        
+        * lay out *each* of the following weeks till end of term with brief goals for each 
+            * week 7:
+                * Finalize the application based off of user-testing within our own team members and the other VR team
+                * Optimize application to run with highest possible framerate
+                * Wire the python and the Unity applications together
+                * Clean up repository structure
+            * week 8:
+                * Address any suggestions or concerns brought up during dog-fooding
+            * week 9:
+                * Finish integrating the suggestions from user-testing
+            * week 10:
+                * Finalize the application!
