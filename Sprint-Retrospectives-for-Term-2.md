@@ -269,6 +269,7 @@
         selfie proof of meeting (https://slack-files.com/TQ19QMD6Z-F013E42V353-fdb82627b1)
         - [x] Ryan Hyun
         - [x] James Lee
+        - [x] Soohwan Park
 
     * what worked well
         * We have established a working connection between the python application and the Unity project.
@@ -283,8 +284,8 @@
         
         * lay out *each* of the following weeks till end of term with brief goals for each 
             * week 9:
+                * Refine UI, design for Backstage and Settings
                 * Test appilication for frame rate issues and adjust the audience settings accordingly
-                * Refine UI for settings
                 * Smooth out the connection for score-following
                 * Finish the functionality to render small/medium/large audience hall, and generate the audience randomly.
             * week 10:
