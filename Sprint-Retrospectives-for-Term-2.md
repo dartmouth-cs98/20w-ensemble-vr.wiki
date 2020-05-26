@@ -232,3 +232,34 @@
                 * Finish integrating the suggestions from user-testing
             * week 10:
                 * Finalize the application!
+
+* Retrospective on Sprint #7: 
+    * members in attendance:
+        selfie proof of meeting (https://slack-files.com/TQ19QMD6Z-F013E42V353-fdb82627b1)
+        - [x] Ryan Hyun
+        - [x] James Lee
+
+    * what worked well
+        * Putting the project together scene-by-scene was fairly painless and easy.
+        * Fixed audience member bugs that cause slow animation loading.
+        * Improved frame rate and performance by randomly causing no movement in some of the parameters
+    * what didn't
+        * We reached a point where progress was limited by the amount of merge conflicts we encountered this week.
+        * We have to redo changes to the audience members to fix merge conflict.
+        
+    * self assessment on progress
+        * where are you in relation to progress towards final product? 
+          * We have a working apk with most of the desired functionality. We need to add lighting and other small details. We also need to make sure the score-following runs smoothly on the Oculus. 
+        
+        * lay out *each* of the following weeks till end of term with brief goals for each 
+            * week 8:
+                * Fix minor bugs and polish scene design
+                * Test the score-following algorithm in Unity
+                * Address any suggestions or concerns brought up during dog-fooding
+                * Finalize what parameters are best for the audience member movement for performance.
+            * week 9:
+                * Finish integrating the suggestions from user-testing
+                * Clean up repository structure
+                * Finish the functionality to render small/medium/large audience hall, and generate the audience randomly.
+            * week 10:
+                * Finalize the application!
