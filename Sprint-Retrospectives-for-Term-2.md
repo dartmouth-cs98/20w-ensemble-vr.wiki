@@ -291,3 +291,31 @@
             * week 10:
                 * Finalize the application!
                 * Clean up repository structure
+* Retrospective on Sprint #9: 
+    * members in attendance:
+        selfie proof of meeting (https://slack-files.com/TQ19QMD6Z-F013E42V353-fdb82627b1)
+        - [x] Ryan Hyun
+        - [x] James Lee
+        - [x] Bryan Shin
+        - [x] Marshall Peng
+        - [x] Soohwan Park
+
+    * what worked well
+        * We have implemented all major functionalities planned for this project. 
+        * We finally fixed some bugs that have been present for weeks.
+        * We added a short demo piece to demonstrate things like audience and orchestra actions, and general user flow.
+        * layed out the full audience, now we only need to adjust animation parameters for frame rate optimization.
+    * what didn't
+        * We still need to test the limits of the Quest to determine the scale of some settings such as audience size.
+        
+    * self assessment on progress
+        * where are you in relation to progress towards final product? 
+          *  We have to polish the project visually. We also have some minor UI fixes to implement.
+          *  We have to decide whether to add some of our stretch features, such as changing audience and hall settings from user preference.
+        
+        * lay out *each* of the following weeks till end of term with brief goals for each 
+            * week 10:
+                * Test application for frame rate issues and adjust the audience settings accordingly
+                * Finalize the application!
+                * Clean up repository structure, including removing unneeded files
+                * Create a score-following demonstration video to display during technigala
